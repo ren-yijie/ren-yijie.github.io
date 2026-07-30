@@ -3,38 +3,270 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Yijie Ren is an MSIM student exploring grounded AI, knowledge networks, history, and human judgment.">
-  <title>Yijie Ren — History, Information & AI</title>
+  <meta name="description" content="Yijie Ren researches reliable, cost-efficient AI grounding for small language models, knowledge networks, and responsible AI.">
+  <title>Yijie Ren — Reliable AI, Knowledge Networks & Information</title>
   <style>
-    :root{--paper:#f3efe6;--ink:#191816;--muted:#625d55;--oxblood:#7a3035;--rule:#c9c0b2}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:radial-gradient(circle at 20% 10%,rgba(255,255,255,.5),transparent 30%),radial-gradient(circle at 80% 70%,rgba(122,48,53,.035),transparent 35%),var(--paper);font-family:Arial,Helvetica,sans-serif}
+    :root{--paper:#f3efe6;--paper2:#ebe4d8;--ink:#191816;--muted:#625d55;--oxblood:#7a3035;--oxblood-dark:#60242a;--rule:#c9c0b2;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;color:var(--ink);background:radial-gradient(circle at 20% 10%,rgba(255,255,255,.55),transparent 30%),radial-gradient(circle at 80% 70%,rgba(122,48,53,.04),transparent 35%),var(--paper);font-family:Arial,Helvetica,sans-serif}
     body:before{content:"";position:fixed;inset:0;opacity:.18;pointer-events:none;z-index:10;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.11'/%3E%3C/svg%3E")}
-    a{color:inherit;text-decoration:none}.site-header{height:128px;margin:0 4.8vw;border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between}.wordmark{font:500 clamp(2.5rem,4vw,3.8rem)/1 Georgia,serif;letter-spacing:-.05em}
-    nav{display:flex;gap:clamp(2rem,5vw,4.5rem);font-size:1.05rem}nav a,.text-link{position:relative}nav a:after,.text-link:after{content:"";position:absolute;left:0;bottom:-.5rem;width:100%;height:1px;background:var(--oxblood);transform:scaleX(0);transform-origin:right;transition:transform .25s ease}nav a:hover:after,nav a:focus-visible:after,.text-link:hover:after,.text-link:focus-visible:after{transform:scaleX(1);transform-origin:left}
-    .hero{min-height:630px;display:grid;grid-template-columns:7vw minmax(0,1fr);gap:2vw;padding:clamp(3.5rem,7vw,7rem) 5vw 4rem}.section-index{color:var(--oxblood);font:400 1.45rem Georgia,serif;padding-top:.9rem}.section-index span:after{content:"";display:block;width:28px;border-bottom:2px solid var(--oxblood);margin-top:.8rem}
-    .eyebrow,.rail-label{color:var(--oxblood);font-size:.76rem;font-weight:650;letter-spacing:.2em;text-transform:uppercase}.hero .eyebrow{margin:0 0 1.4rem}h1,h2,h3,p{margin-top:0}h1{font:400 clamp(4.4rem,7.5vw,8rem)/.92 Georgia,serif;letter-spacing:-.065em;margin-bottom:2.2rem;max-width:1100px}.hero-intro{max-width:660px;color:#37332e;font-size:clamp(1.15rem,1.65vw,1.45rem);line-height:1.55;margin-bottom:2.5rem}
-    .hero-actions{display:flex;align-items:center;gap:3.4rem}.button{min-height:60px;padding:0 2.1rem;display:inline-flex;align-items:center;gap:1.5rem;transition:transform .2s ease,background .2s ease}.primary{color:#fff;background:var(--oxblood)}.primary:hover,.primary:focus-visible{background:#622329;transform:translateY(-2px)}.text-link{color:var(--oxblood);font-weight:550}
-    .project-rail{margin:0 5vw;padding:1.65rem 1.2rem;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);display:grid;grid-template-columns:80px 1fr auto;gap:1.4rem;align-items:center;transition:background .2s ease}.project-rail:hover{background:rgba(255,255,255,.28)}.project-mark{width:42px;height:42px;border:1px solid var(--oxblood);color:var(--oxblood);border-radius:50%;display:grid;place-items:center}.project-rail strong{display:block;margin-top:.45rem;font:400 clamp(1.4rem,2.4vw,2rem) Georgia,serif}
-    .section{padding:clamp(6rem,10vw,10rem) 5vw;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:minmax(130px,1fr) 5fr;gap:4vw}.section-heading span{color:var(--oxblood);font:400 1.1rem Georgia,serif}.section-heading p{margin-top:1rem;color:var(--muted);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}.about-copy h2,.notes-intro h2,footer h2{font:400 clamp(2.7rem,5vw,5.3rem)/1 Georgia,serif;letter-spacing:-.045em;max-width:1050px}
-    .two-column-copy{display:grid;grid-template-columns:1fr 1fr;gap:5vw;margin-top:5rem}.two-column-copy p,.notes-intro p{color:var(--muted);font-size:1.08rem;line-height:1.8}.featured-project{background:var(--ink);color:var(--paper);padding:clamp(2rem,4vw,4rem)}.project-meta{display:flex;justify-content:space-between;color:#aaa49a;font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;border-bottom:1px solid #48443e;padding-bottom:1.5rem}
-    .project-body{display:grid;grid-template-columns:1.2fr .8fr;gap:5vw;padding-top:4rem}.project-body h2{font:400 clamp(2.7rem,4.6vw,5rem)/1 Georgia,serif;letter-spacing:-.04em}.project-description p{color:#cbc5bb;font-size:1.05rem;line-height:1.7}.project-description ul{margin:2.2rem 0 0;padding:0;list-style:none;border-top:1px solid #48443e}.project-description li{padding:.9rem 0;border-bottom:1px solid #48443e;color:#e4ded5}
-    .experience-grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:2rem;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}.experience-grid article{padding:2rem;border-right:1px solid var(--rule)}.experience-grid article:last-child{border-right:0}.experience-grid h3{font:400 1.8rem Georgia,serif;margin:1.5rem 0 .7rem}.experience-grid p{line-height:1.6}.muted{color:var(--muted)}
-    .notes-intro{display:grid;grid-template-columns:1.5fr .7fr;gap:5vw;align-items:end}.note-list{margin-top:5rem}.note-list article{display:grid;grid-template-columns:70px 1fr auto;align-items:baseline;gap:2rem;padding:2.2rem 0;border-top:1px solid var(--rule)}.note-list article:last-child{border-bottom:1px solid var(--rule)}.note-list span{color:var(--oxblood);font:400 1rem Georgia,serif}.note-list h3{font:400 clamp(1.6rem,2.6vw,2.5rem) Georgia,serif}.note-list p{color:var(--muted);font-size:.82rem}
-    footer{min-height:420px;padding:6rem 5vw 2rem;display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:start;background:var(--oxblood);color:var(--paper)}footer .eyebrow{color:#e9c8c2}footer h2{max-width:850px}footer>a{border-bottom:1px solid currentColor;padding-bottom:.35rem}.copyright{grid-column:1/-1;align-self:end;color:#e9c8c2;margin:0}
-    @media(max-width:900px){.hero{grid-template-columns:45px 1fr}h1 br{display:none}.section{grid-template-columns:1fr}.project-body,.notes-intro{grid-template-columns:1fr}.experience-grid{grid-template-columns:1fr}.experience-grid article{border-right:0;border-bottom:1px solid var(--rule)}.note-list article{grid-template-columns:45px 1fr}.note-list p{grid-column:2}}
-    @media(max-width:620px){.site-header{height:94px}.wordmark{font-size:2.2rem}nav{gap:1rem;font-size:.82rem}.hero{min-height:auto;display:block;padding-top:4rem}.section-index{margin-bottom:2rem}h1{font-size:clamp(3.2rem,15vw,4.5rem)}.hero-actions{align-items:flex-start;flex-direction:column;gap:2rem}.project-rail{grid-template-columns:48px 1fr}.project-rail>:last-child{display:none}.two-column-copy{grid-template-columns:1fr;margin-top:3rem}.note-list article{grid-template-columns:1fr;gap:.7rem}.note-list p{grid-column:1}footer{grid-template-columns:1fr}}
-    @media(prefers-reduced-motion:no-preference){.hero-copy>*{animation:reveal .55s both ease-out}.hero-copy>:nth-child(2){animation-delay:.08s}.hero-copy>:nth-child(3){animation-delay:.16s}.hero-copy>:nth-child(4){animation-delay:.24s}@keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .site-header{height:128px;margin:0 4.8vw;border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between}
+    .wordmark{font:500 clamp(2.5rem,4vw,3.8rem)/1 Georgia,serif;letter-spacing:-.05em}
+    nav{display:flex;align-items:center;gap:clamp(1.5rem,4vw,4rem);font-size:1rem}
+    nav a,.text-link{position:relative}
+    nav a:after,.text-link:after{content:"";position:absolute;left:0;bottom:-.5rem;width:100%;height:1px;background:var(--oxblood);transform:scaleX(0);transform-origin:right;transition:transform .25s ease}
+    nav a:hover:after,nav a:focus-visible:after,.text-link:hover:after,.text-link:focus-visible:after{transform:scaleX(1);transform-origin:left}
+    .nav-resume{border:1px solid var(--oxblood);color:var(--oxblood);padding:.72rem 1rem;background:transparent;cursor:pointer}
+    .hero{min-height:650px;display:grid;grid-template-columns:7vw minmax(0,1fr);gap:2vw;padding:clamp(3.5rem,7vw,7rem) 5vw 4rem}
+    .section-index{color:var(--oxblood);font:400 1.45rem Georgia,serif;padding-top:.9rem}
+    .section-index span:after{content:"";display:block;width:28px;border-bottom:2px solid var(--oxblood);margin-top:.8rem}
+    .eyebrow,.rail-label{color:var(--oxblood);font-size:.76rem;font-weight:650;letter-spacing:.2em;text-transform:uppercase}
+    .hero .eyebrow{margin:0 0 1.4rem}
+    h1,h2,h3,p{margin-top:0}
+    h1{font:400 clamp(4.1rem,7vw,7.5rem)/.94 Georgia,serif;letter-spacing:-.06em;margin-bottom:2.2rem;max-width:1150px}
+    .hero-intro{max-width:720px;color:#37332e;font-size:clamp(1.15rem,1.65vw,1.42rem);line-height:1.55;margin-bottom:2.5rem}
+    .hero-actions{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+    .button{min-height:58px;padding:0 1.8rem;border:1px solid var(--oxblood);display:inline-flex;align-items:center;gap:1.1rem;cursor:pointer;transition:transform .2s ease,background .2s ease}
+    .primary{color:#fff;background:var(--oxblood)}
+    .primary:hover,.primary:focus-visible{background:var(--oxblood-dark);transform:translateY(-2px)}
+    .secondary{color:var(--oxblood);background:transparent}
+    .secondary:hover,.secondary:focus-visible{background:rgba(122,48,53,.07);transform:translateY(-2px)}
+    .project-rail{margin:0 5vw;padding:1.65rem 1.2rem;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);display:grid;grid-template-columns:80px 1fr auto;gap:1.4rem;align-items:center;transition:background .2s ease}
+    .project-rail:hover{background:rgba(255,255,255,.28)}
+    .project-mark{width:42px;height:42px;border:1px solid var(--oxblood);color:var(--oxblood);border-radius:50%;display:grid;place-items:center}
+    .project-rail strong{display:block;margin-top:.45rem;font:400 clamp(1.4rem,2.4vw,2rem) Georgia,serif}
+    .section{padding:clamp(6rem,10vw,10rem) 5vw;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:minmax(130px,1fr) 5fr;gap:4vw}
+    .section-heading span{color:var(--oxblood);font:400 1.1rem Georgia,serif}
+    .section-heading p{margin-top:1rem;color:var(--muted);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}
+    .about-copy h2,.research-intro h2,.resume-copy h2,footer h2{font:400 clamp(2.7rem,5vw,5.2rem)/1 Georgia,serif;letter-spacing:-.045em;max-width:1050px}
+    .two-column-copy{display:grid;grid-template-columns:1fr 1fr;gap:5vw;margin-top:5rem}
+    .two-column-copy p,.research-intro p,.resume-copy>p{color:var(--muted);font-size:1.08rem;line-height:1.8}
+    .featured-project{background:var(--ink);color:var(--paper);padding:clamp(2rem,4vw,4rem)}
+    .project-meta{display:flex;justify-content:space-between;color:#aaa49a;font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;border-bottom:1px solid #48443e;padding-bottom:1.5rem}
+    .project-body{display:grid;grid-template-columns:1.05fr .95fr;gap:5vw;padding-top:4rem}
+    .project-body h2{font:400 clamp(2.7rem,4.6vw,5rem)/1 Georgia,serif;letter-spacing:-.04em}
+    .project-description p{color:#cbc5bb;font-size:1.05rem;line-height:1.7}
+    .project-description ul{margin:2.2rem 0 0;padding:0;list-style:none;border-top:1px solid #48443e}
+    .project-description li{padding:.9rem 0;border-bottom:1px solid #48443e;color:#e4ded5}
+    .metrics{display:grid;grid-template-columns:repeat(3,1fr);margin-top:1px;background:var(--ink);color:var(--paper)}
+    .metric{padding:2rem clamp(1.2rem,3vw,2.5rem);border-top:1px solid #48443e;border-right:1px solid #48443e}
+    .metric:last-child{border-right:0}
+    .metric strong{display:block;color:#fff;font:400 clamp(2.3rem,4vw,4rem) Georgia,serif}
+    .metric span{display:block;margin-top:.6rem;color:#aaa49a;line-height:1.5}
+    .research-intro{display:grid;grid-template-columns:1.5fr .7fr;gap:5vw;align-items:end}
+    .timeline{margin-top:5rem;border-top:1px solid var(--rule)}
+    .timeline article{display:grid;grid-template-columns:minmax(170px,.6fr) 1.5fr .65fr;gap:2rem;padding:2.3rem 0;border-bottom:1px solid var(--rule)}
+    .timeline h3{font:400 clamp(1.5rem,2.4vw,2.15rem) Georgia,serif;margin-bottom:.55rem}
+    .timeline p{color:var(--muted);line-height:1.65;margin-bottom:0}
+    .timeline .date{color:var(--oxblood);font-size:.82rem;letter-spacing:.08em;text-align:right}
+    .skills{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:3rem}
+    .skills span{padding:.72rem 1rem;border:1px solid var(--rule);background:rgba(255,255,255,.2);font-size:.9rem}
+    .resume-section{background:var(--paper2)}
+    .resume-panel{display:grid;grid-template-columns:1fr minmax(260px,.6fr);gap:5vw;align-items:center}
+    .resume-actions{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.2rem}
+    .resume-card{background:var(--ink);color:var(--paper);padding:2rem;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:18px 18px 0 rgba(122,48,53,.12)}
+    .resume-card .doc-icon{font:400 4rem Georgia,serif;color:#d7aaa4}
+    .resume-card h3{font:400 2.1rem Georgia,serif;margin-bottom:.7rem}
+    .resume-card p{color:#aaa49a;line-height:1.6;margin-bottom:0}
+    footer{min-height:420px;padding:6rem 5vw 2rem;display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:start;background:var(--oxblood);color:var(--paper)}
+    footer .eyebrow{color:#e9c8c2}
+    footer h2{max-width:850px}
+    footer>a{border-bottom:1px solid currentColor;padding-bottom:.35rem}
+    .copyright{grid-column:1/-1;align-self:end;color:#e9c8c2;margin:0}
+    dialog{width:min(1000px,92vw);height:min(820px,90vh);padding:0;border:0;background:var(--paper);color:var(--ink);box-shadow:0 24px 80px rgba(0,0,0,.35)}
+    dialog::backdrop{background:rgba(18,16,14,.78);backdrop-filter:blur(3px)}
+    .dialog-head{height:76px;padding:0 1.5rem;border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .dialog-head strong{font:400 1.4rem Georgia,serif}
+    .dialog-actions{display:flex;align-items:center;gap:.7rem}
+    .dialog-actions a,.dialog-actions button{border:1px solid var(--rule);background:transparent;padding:.65rem .85rem;cursor:pointer}
+    .dialog-actions a:hover,.dialog-actions button:hover{border-color:var(--oxblood);color:var(--oxblood)}
+    .resume-frame{display:block;width:100%;height:calc(100% - 76px);border:0;background:#ddd}
+    @media(max-width:900px){
+      .hero{grid-template-columns:45px 1fr}
+      h1 br{display:none}
+      .section{grid-template-columns:1fr}
+      .project-body,.research-intro,.resume-panel{grid-template-columns:1fr}
+      .timeline article{grid-template-columns:1fr 2fr}
+      .timeline .date{text-align:left}
+      .metrics{grid-template-columns:1fr}
+      .metric{border-right:0;border-bottom:1px solid #48443e}
+    }
+    @media(max-width:650px){
+      .site-header{height:94px}
+      .wordmark{font-size:2rem}
+      nav a:not(.nav-resume){display:none}
+      .nav-resume{padding:.6rem .8rem}
+      .hero{min-height:auto;display:block;padding-top:4rem}
+      .section-index{margin-bottom:2rem}
+      h1{font-size:clamp(3.2rem,14vw,4.5rem)}
+      .hero-actions{align-items:stretch;flex-direction:column}
+      .hero-actions .button{justify-content:center}
+      .project-rail{grid-template-columns:48px 1fr}
+      .project-rail>:last-child{display:none}
+      .two-column-copy{grid-template-columns:1fr;margin-top:3rem}
+      .timeline article{grid-template-columns:1fr;gap:.8rem}
+      footer{grid-template-columns:1fr}
+      .dialog-head{height:auto;padding:1rem;align-items:flex-start}
+      .dialog-actions{flex-wrap:wrap;justify-content:flex-end}
+      .resume-frame{height:calc(100% - 100px)}
+    }
+    @media(prefers-reduced-motion:no-preference){
+      .hero-copy>*{animation:reveal .55s both ease-out}
+      .hero-copy>:nth-child(2){animation-delay:.08s}
+      .hero-copy>:nth-child(3){animation-delay:.16s}
+      .hero-copy>:nth-child(4){animation-delay:.24s}
+      @keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+    }
   </style>
 </head>
 <body>
 <main>
-  <header class="site-header"><a class="wordmark" href="#top" aria-label="Yijie Ren, home">Yijie Ren</a><nav aria-label="Primary navigation"><a href="#about">About</a><a href="#work">Work</a><a href="#notes">Notes</a></nav></header>
-  <section class="hero" id="top"><div class="section-index" aria-hidden="true"><span>01</span></div><div class="hero-copy"><p class="eyebrow">History × Information × Technology</p><h1>History, information,<br>and the systems<br>between them.</h1><p class="hero-intro">MSIM student at the University of Washington exploring grounded AI, knowledge networks, and how technology meets human judgment.</p><div class="hero-actions"><a class="button primary" href="#work">Explore my work <span aria-hidden="true">↗</span></a><a class="text-link" href="#notes">Read my notes</a></div></div></section>
-  <a class="project-rail" href="#featured-project"><span class="project-mark" aria-hidden="true">✦</span><span><span class="rail-label">Current project</span><strong>Zero-knowledge network discovery for AI systems</strong></span><span aria-hidden="true">↗</span></a>
-  <section class="section about" id="about"><div class="section-heading"><span>02</span><p>About</p></div><div class="about-copy"><h2>I study how information becomes knowledge—and how knowledge shapes action.</h2><div class="two-column-copy"><p>My background in history taught me to examine sources, context, institutions, and the stories systems tell about themselves. In information management, I bring that same habit of inquiry to AI: how models find evidence, how people evaluate their answers, and how we design systems worthy of trust.</p><p>I am especially interested in knowledge networks, LLM grounding, research methodology, and evaluation. Outside of project work, I write about technology, history, ethics, culture, and the difficult judgments that connect them.</p></div></div></section>
-  <section class="section work" id="work"><div class="section-heading"><span>03</span><p>Selected work</p></div><div><article class="featured-project" id="featured-project"><div class="project-meta"><span>MSIM Practicum</span><span>2026</span></div><div class="project-body"><div><p class="eyebrow">Featured research</p><h2>Zero-knowledge network discovery for AI systems</h2></div><div class="project-description"><p>A sponsored industry project exploring a domain-agnostic layer between knowledge networks and large language models—designed to ground reasoning and adapt as information changes.</p><ul aria-label="Project focus areas"><li>Knowledge networks in the LLM context</li><li>Research and testing methodology</li><li>Effectiveness and efficiency benchmarks</li><li>UX and information architecture strategy</li></ul></div></div></article><div class="experience-grid"><article><p class="eyebrow">Graduate study</p><h3>Information Management</h3><p>University of Washington · MSIM</p><p class="muted">AI systems, research methods, information architecture</p></article><article><p class="eyebrow">Foundation</p><h3>History</h3><p>University of Washington</p><p class="muted">Sources, institutions, context, and historical reasoning</p></article><article><p class="eyebrow">Community</p><h3>Social Impact</h3><p>Long-term volunteer and organizer</p><p class="muted">Community programs, access, and civic participation</p></article></div></div></section>
-  <section class="section notes" id="notes"><div class="section-heading"><span>04</span><p>Notes & interests</p></div><div><div class="notes-intro"><h2>Questions I keep returning to.</h2><p>A developing collection of research notes, reflections, and arguments. These themes will become essays and project updates over time.</p></div><div class="note-list"><article><span>01</span><h3>What makes an AI answer grounded?</h3><p>Knowledge networks · LLM evaluation · Evidence</p></article><article><span>02</span><h3>How should systems represent uncertainty?</h3><p>Research methodology · Confidence · Human judgment</p></article><article><span>03</span><h3>What can historical reasoning teach system design?</h3><p>Context · Institutions · Information ethics</p></article></div></div></section>
-  <footer><div><p class="eyebrow">Yijie Ren</p><h2>Thinking across disciplines, building with care.</h2></div><a href="#top">Back to top ↑</a><p class="copyright">© 2026 Yijie Ren</p></footer>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Yijie Ren, home">Yijie Ren</a>
+    <nav aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#work">Research</a>
+      <a href="#experience">Experience</a>
+      <button class="nav-resume" data-open-resume>Résumé ↗</button>
+    </nav>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="section-index" aria-hidden="true"><span>01</span></div>
+    <div class="hero-copy">
+      <p class="eyebrow">Small Language Models × Knowledge Networks × Responsible AI</p>
+      <h1>Reliable AI,<br>grounded in<br>evidence.</h1>
+      <p class="hero-intro">I am an MSIM candidate at the University of Washington researching how structured external knowledge can help small language models reduce hallucinations while preserving accuracy, speed, and affordability.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#work">Explore my research <span aria-hidden="true">↗</span></a>
+        <button class="button secondary" data-open-resume>View résumé</button>
+        <a class="text-link" href="Yijie_Ren_Resume_CN.pdf" download>Download PDF ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <a class="project-rail" href="#featured-project">
+    <span class="project-mark" aria-hidden="true">✦</span>
+    <span><span class="rail-label">Current research · LumIntelligence × UW iSchool</span><strong>Low-cost knowledge-network grounding for small language models</strong></span>
+    <span aria-hidden="true">↗</span>
+  </a>
+
+  <section class="section about" id="about">
+    <div class="section-heading"><span>02</span><p>About</p></div>
+    <div class="about-copy">
+      <h2>I connect historical reasoning with the design of trustworthy information systems.</h2>
+      <div class="two-column-copy">
+        <p>My background in history trained me to scrutinize sources, context, institutions, and competing interpretations. In information management, I apply the same discipline to AI: tracing where an answer comes from, identifying weak evidence, and designing systems that can represent uncertainty instead of concealing it.</p>
+        <p>My current work centers on small language models, knowledge-graph grounding, hallucination and factuality evaluation, provenance, and the cost-accuracy trade-off. I am interested in AI systems that are not only capable, but also efficient, auditable, and responsible.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section work" id="work">
+    <div class="section-heading"><span>03</span><p>Featured research</p></div>
+    <div>
+      <article class="featured-project" id="featured-project">
+        <div class="project-meta"><span>MSIM Sponsored Practicum · LumIntelligence</span><span>June 2026 — Present</span></div>
+        <div class="project-body">
+          <div>
+            <p class="eyebrow">Small-model reliability</p>
+            <h2>Zero-Knowledge Network Discovery for AI Systems</h2>
+          </div>
+          <div class="project-description">
+            <p>Working in a four-person team, I investigate how small language models can use structured external knowledge to reduce hallucinations under constrained compute and API budgets. The project turns a broad research vision into a practical grounding prototype, evaluation framework, and sponsor-facing roadmap.</p>
+            <ul aria-label="Project contributions">
+              <li>Analyzed uncertainty across MENTIONS, IS_CONCEPT, and BELONGS_TO relations</li>
+              <li>Proposed confidence-weighted edges, path scoring, and source provenance</li>
+              <li>Designed low-confidence refusal to limit unsupported answers</li>
+              <li>Benchmarked SLM-only, vector RAG, graph-grounded SLM, and larger-model baselines</li>
+              <li>Evaluated factual accuracy, unsupported claims, retrieval quality, latency, and API cost</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      <div class="metrics" aria-label="Project metrics">
+        <div class="metric"><strong>37,688</strong><span>nodes analyzed in the prototype knowledge graph</span></div>
+        <div class="metric"><strong>75,290</strong><span>directed edges assessed for relation uncertainty</span></div>
+        <div class="metric"><strong>4 × 30</strong><span>four researchers working within a one-month delivery window</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="section-heading"><span>04</span><p>Experience</p></div>
+    <div>
+      <div class="research-intro">
+        <h2>Research, operations, and long-term community practice.</h2>
+        <p>My work combines empirical research, information management, real-world operational data, and sustained civic engagement.</p>
+      </div>
+      <div class="timeline">
+        <article>
+          <p class="eyebrow">Research</p>
+          <div><h3>AI Ethics & Governance Researcher</h3><p>University of Washington · Audited LLM bias, truthfulness, and fairness. Led an experiment on AI cognitive failure in which hint exposure produced a 33% model flip rate.</p></div>
+          <p class="date">Oct 2025 — Present</p>
+        </article>
+        <article>
+          <p class="eyebrow">Professional</p>
+          <div><h3>Supply Chain Operations Intern</h3><p>Yipan Commercial LLC · Managed supplier data, analyzed operating indicators, and structured vendor information collected at ASD Market Week to support business development.</p></div>
+          <p class="date">Mar 2026 — Present</p>
+        </article>
+        <article>
+          <p class="eyebrow">Leadership</p>
+          <div><h3>Social Worker & Volunteer</h3><p>Beijing Social Work Development Center for Facilitators · Contributed to grassroots programs serving migrant workers, low-income families, older adults, and children; supported research, translation, and cross-cultural collaboration.</p></div>
+          <p class="date">2008 — Present</p>
+        </article>
+      </div>
+      <div class="skills" aria-label="Skills">
+        <span>Small Language Models</span><span>LLM / SLM Grounding</span><span>Hallucination Evaluation</span><span>Cost-Accuracy Optimization</span><span>Knowledge Graphs</span><span>Entity Resolution</span><span>Source Provenance</span><span>AI Ethics & Governance</span><span>Research Design</span><span>Python</span><span>JSON</span><span>Graph Data Analysis</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section resume-section" id="resume">
+    <div class="section-heading"><span>05</span><p>Résumé</p></div>
+    <div class="resume-panel">
+      <div class="resume-copy">
+        <h2>Research details, education, experience, and skills—together in one document.</h2>
+        <p>My current résumé includes the LumIntelligence practicum, small-model reliability research, AI ethics and governance work, professional experience, community leadership, awards, and technical skills.</p>
+        <div class="resume-actions">
+          <button class="button primary" data-open-resume>Preview résumé ↗</button>
+          <a class="button secondary" href="Yijie_Ren_Resume_CN.pdf" download>Download PDF ↓</a>
+        </div>
+      </div>
+      <div class="resume-card" aria-label="Résumé document">
+        <span class="doc-icon" aria-hidden="true">⌑</span>
+        <div><p class="eyebrow">Current edition</p><h3>Yijie Ren — 中文简历</h3><p>PDF · 2 pages · Updated July 2026</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div><p class="eyebrow">Yijie Ren · Seattle, Washington</p><h2>Building AI systems that know what they know—and what they do not.</h2></div>
+    <a href="#top">Back to top ↑</a>
+    <p class="copyright">© 2026 Yijie Ren</p>
+  </footer>
 </main>
+
+<dialog id="resume-dialog" aria-labelledby="resume-title">
+  <div class="dialog-head">
+    <strong id="resume-title">Yijie Ren — Résumé</strong>
+    <div class="dialog-actions">
+      <a href="Yijie_Ren_Resume_CN.pdf" target="_blank" rel="noopener">Open PDF</a>
+      <a href="Yijie_Ren_Resume_CN.pdf" download>Download</a>
+      <button id="close-resume" aria-label="Close résumé preview">Close ×</button>
+    </div>
+  </div>
+  <iframe class="resume-frame" src="Yijie_Ren_Resume_CN.pdf#view=FitH" title="Yijie Ren résumé PDF preview"></iframe>
+</dialog>
+
+<script>
+  const resumeDialog=document.getElementById("resume-dialog");
+  document.querySelectorAll("[data-open-resume]").forEach(button=>button.addEventListener("click",()=>resumeDialog.showModal()));
+  document.getElementById("close-resume").addEventListener("click",()=>resumeDialog.close());
+  resumeDialog.addEventListener("click",event=>{if(event.target===resumeDialog)resumeDialog.close()});
+</script>
 </body>
 </html>
