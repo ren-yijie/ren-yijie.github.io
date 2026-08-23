@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Yijie Ren works at the intersection of trustworthy AI retrieval, provenance-aware knowledge graphs, information management, and responsible AI.">
-  <title>Yijie Ren — Trustworthy AI Retrieval & Information Systems</title>
+  <title>Yijie Ren — Trustworthy AI Retrieval &amp; Information Systems</title>
   <style>
     :root{--paper:#f3efe6;--paper2:#ebe4d8;--ink:#191816;--muted:#625d55;--oxblood:#7a3035;--oxblood-dark:#60242a;--rule:#c9c0b2;--white:#fff}
     *{box-sizing:border-box}
@@ -21,7 +21,7 @@
     nav a:hover:after,nav a:focus-visible:after,.text-link:hover:after,.text-link:focus-visible:after{transform:scaleX(1);transform-origin:left}
     .nav-resume{border:1px solid var(--oxblood);color:var(--oxblood);padding:.72rem 1rem;background:transparent;cursor:pointer}
     .hero{min-height:650px;display:grid;grid-template-columns:7vw minmax(0,1fr);gap:2vw;padding:clamp(3.5rem,7vw,7rem) 5vw 4rem}
-    .hero-content{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.65fr);gap:clamp(2.5rem,5vw,6rem);align-items:center}
+    .hero-content{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(260px,.55fr);gap:clamp(2.5rem,5vw,6rem);align-items:start}
     .section-index{color:var(--oxblood);font:400 1.45rem Georgia,serif;padding-top:.9rem}
     .section-index span:after{content:"";display:block;width:28px;border-bottom:2px solid var(--oxblood);margin-top:.8rem}
     .eyebrow,.rail-label{color:var(--oxblood);font-size:.76rem;font-weight:650;letter-spacing:.2em;text-transform:uppercase}
@@ -30,10 +30,12 @@
     h1{font:400 clamp(4rem,6.2vw,6.8rem)/.94 Georgia,serif;letter-spacing:-.06em;margin-bottom:2.2rem;max-width:900px}
     .hero-intro{max-width:720px;color:#37332e;font-size:clamp(1.15rem,1.65vw,1.42rem);line-height:1.55;margin-bottom:2.5rem}
     .hero-actions{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-    .hero-portrait{margin:0;position:relative;isolation:isolate;justify-self:end;width:min(100%,440px)}
+    .hero-links{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.5rem;color:var(--muted);font-size:.9rem}
+    .hero-portrait{margin:0;position:relative;isolation:isolate;justify-self:end;width:min(100%,360px)}
     .hero-portrait:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--oxblood);z-index:-1}
-    .hero-portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center;border:1px solid var(--rule);filter:saturate(.88) contrast(1.03)}
-    .hero-portrait figcaption{margin-top:1rem;color:var(--muted);font-size:.72rem;letter-spacing:.15em;text-transform:uppercase}
+    .hero-portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center;border:1px solid var(--rule);filter:saturate(.88) contrast(1.03)}
+    .hero-portrait figcaption{margin-top:1rem;color:var(--muted);font-size:.72rem;line-height:1.55;letter-spacing:.15em;text-transform:uppercase}
+    .hero-portrait figcaption strong{display:block;color:var(--ink);font-size:.78rem;font-weight:650}
     .button{min-height:58px;padding:0 1.8rem;border:1px solid var(--oxblood);display:inline-flex;align-items:center;gap:1.1rem;cursor:pointer;transition:transform .2s ease,background .2s ease}
     .primary{color:#fff;background:var(--oxblood)}
     .primary:hover,.primary:focus-visible{background:var(--oxblood-dark);transform:translateY(-2px)}
@@ -54,8 +56,10 @@
     .project-body{display:grid;grid-template-columns:1.05fr .95fr;gap:5vw;padding-top:4rem}
     .project-body h2{font:400 clamp(2.7rem,4.6vw,5rem)/1 Georgia,serif;letter-spacing:-.04em}
     .project-description p{color:#cbc5bb;font-size:1.05rem;line-height:1.7}
-    .project-description ul{margin:2.2rem 0 0;padding:0;list-style:none;border-top:1px solid #48443e}
-    .project-description li{padding:.9rem 0;border-bottom:1px solid #48443e;color:#e4ded5}
+    .project-story{margin-top:2.2rem;border-top:1px solid #48443e}
+    .project-story section{padding:1.1rem 0;border-bottom:1px solid #48443e}
+    .project-story h3{margin:0 0 .45rem;color:#fff;font:400 1.25rem Georgia,serif}
+    .project-story p{margin:0;color:#c8c1b7;font-size:.98rem;line-height:1.65}
     .metrics{display:grid;grid-template-columns:repeat(3,1fr);margin-top:1px;background:var(--ink);color:var(--paper)}
     .metric{padding:2rem clamp(1.2rem,3vw,2.5rem);border-top:1px solid #48443e;border-right:1px solid #48443e}
     .metric:last-child{border-right:0}
@@ -87,7 +91,8 @@
     footer{min-height:420px;padding:6rem 5vw 2rem;display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:start;background:var(--oxblood);color:var(--paper)}
     footer .eyebrow{color:#e9c8c2}
     footer h2{max-width:850px}
-    footer>a{border-bottom:1px solid currentColor;padding-bottom:.35rem}
+    .footer-links{display:flex;gap:1.5rem;flex-wrap:wrap;justify-content:flex-end}
+    .footer-links a{border-bottom:1px solid currentColor;padding-bottom:.35rem}
     .copyright{grid-column:1/-1;align-self:end;color:#e9c8c2;margin:0}
     dialog{width:min(1000px,92vw);height:min(820px,90vh);padding:0;border:0;background:var(--paper);color:var(--ink);box-shadow:0 24px 80px rgba(0,0,0,.35)}
     dialog::backdrop{background:rgba(18,16,14,.78);backdrop-filter:blur(3px)}
@@ -100,7 +105,7 @@
     @media(max-width:900px){
       .hero{grid-template-columns:45px 1fr}
       .hero-content{grid-template-columns:1fr}
-      .hero-portrait{justify-self:start;width:min(72vw,430px);margin-top:1rem}
+      .hero-portrait{justify-self:start;width:min(62vw,360px);margin-top:1rem}
       h1 br{display:none}
       .section{grid-template-columns:1fr}
       .project-body,.research-intro,.resume-panel{grid-template-columns:1fr}
@@ -122,12 +127,14 @@
       h1{font-size:clamp(3.2rem,14vw,4.5rem)}
       .hero-actions{align-items:stretch;flex-direction:column}
       .hero-actions .button{justify-content:center}
+      .hero-links{gap:1rem 1.5rem}
       .project-rail{grid-template-columns:48px 1fr}
       .project-rail>:last-child{display:none}
       .two-column-copy{grid-template-columns:1fr;margin-top:3rem}
       .timeline article{grid-template-columns:1fr;gap:.8rem}
       .resume-cards{grid-template-columns:1fr}
       footer{grid-template-columns:1fr}
+      .footer-links{justify-content:flex-start}
       .dialog-head{height:auto;padding:1rem;align-items:flex-start}
       .dialog-actions{flex-wrap:wrap;justify-content:flex-end}
       .resume-frame{height:calc(100% - 100px)}
@@ -149,6 +156,7 @@
       <a href="#about">About</a>
       <a href="#work">Research</a>
       <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
       <button class="nav-resume" data-open-resume="english">Résumés ↗</button>
     </nav>
   </header>
@@ -161,15 +169,17 @@
         <h1>Evidence first.<br>Claims within<br>their limits.</h1>
         <p class="hero-intro">I am a University of Washington MSIM candidate working on trustworthy AI retrieval: provenance-aware graph methods, reproducible evaluation, and information systems that make evidence and uncertainty visible.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#work">Explore the completed project <span aria-hidden="true">↗</span></a>
-          <a class="button secondary" href="https://github.com/ren-yijie/provenance-aware-graph-retrieval" target="_blank" rel="noopener">View GitHub portfolio ↗</a>
-          <button class="button secondary" data-open-resume="english">View English résumé</button>
-          <a class="text-link" href="Yijie_Ren_Resume_English.pdf" download>Download English PDF ↓</a>
+          <a class="button primary" href="#work">View selected work <span aria-hidden="true">↗</span></a>
+          <button class="button secondary" data-open-resume="english">View résumé</button>
+        </div>
+        <div class="hero-links" aria-label="Additional links">
+          <a class="text-link" href="https://github.com/ren-yijie" target="_blank" rel="noopener">GitHub profile ↗</a>
+          <a class="text-link" href="Yijie_Ren_Resume_English.pdf" download>Download résumé ↓</a>
         </div>
       </div>
       <figure class="hero-portrait">
         <img src="assets/yijie-ren-portrait.png" alt="Portrait of Yijie Ren at Times Square–42nd Street station" width="1122" height="1402" fetchpriority="high">
-        <figcaption>Yijie Ren · New York City</figcaption>
+        <figcaption><strong>Yijie Ren · New York City</strong>Information researcher working across trustworthy AI, knowledge systems, and evidence.</figcaption>
       </figure>
     </div>
   </section>
@@ -185,7 +195,7 @@
     <div class="about-copy">
       <h2>I connect historical reasoning with the design of trustworthy information systems.</h2>
       <div class="two-column-copy">
-        <p>My background in history trained me to scrutinize sources, context, institutions, and competing interpretations. In information management, I apply the same discipline to AI: tracing where an answer comes from, identifying weak evidence, and designing systems that can represent uncertainty instead of concealing it.</p>
+        <p>My background in history trained me to scrutinize sources, context, institutions, and competing interpretations. That habit—asking who produced a claim, from what evidence, and within which limits—is what drew me to trustworthy AI. In information management, I apply the same discipline to tracing where an answer comes from and designing systems that represent uncertainty instead of concealing it.</p>
         <p>My work centers on trustworthy retrieval, knowledge-graph grounding, hallucination and factuality evaluation, provenance, and the cost-accuracy trade-off. I am especially interested in the translation layer between AI research and auditable product decisions: what evidence a system may use, how results should be evaluated, and which claims the evidence can actually support.</p>
       </div>
     </div>
@@ -202,14 +212,12 @@
             <h2>Zero-Knowledge Network Discovery for AI Systems</h2>
           </div>
           <div class="project-description">
-            <p>Completed with a four-person team, this practicum examined how automatically discovered graph relationships should be allowed to influence an AI system. The final portfolio integrates a canonical Knowledge Warehouse, evidence-based routing, graph retrieval, a proposed confidence layer, and source-level evaluation.</p>
-            <ul aria-label="Project contributions">
-              <li>Narrowed a broad AI-trust problem into a controlled, source-level retrieval benchmark</li>
-              <li>Integrated methodology for identity resolution, provenance checks, routing, and evaluation</li>
-              <li>Built and documented a frozen 50-profile synthetic graph and 30-question matrix</li>
-              <li>Developed the four-stage prototype narrative and public, reproducible release package</li>
-              <li>Led the final report synthesis and sponsor handoff presentation</li>
-            </ul>
+            <p>Completed with a four-person team, this practicum asked when automatically discovered graph relationships should be allowed to influence an AI system.</p>
+            <div class="project-story" aria-label="Project overview">
+              <section><h3>Problem</h3><p>Unverified graph relationships can make retrieval look authoritative while weakening the evidence behind an answer.</p></section>
+              <section><h3>What I built</h3><p>I helped narrow the research question into a controlled benchmark, integrate identity resolution and provenance checks, document a frozen 50-profile graph and 30-question matrix, and synthesize the final report and sponsor handoff.</p></section>
+              <section><h3>Evidence &amp; limits</h3><p>The public release includes verified 30-source pilot results and a calculation-ready 50-source evaluation package. The larger method comparison remains explicitly unrun, so no unsupported winner is claimed.</p></section>
+            </div>
             <a class="portfolio-link" href="https://github.com/ren-yijie/provenance-aware-graph-retrieval" target="_blank" rel="noopener">Open the reproducible GitHub portfolio ↗</a>
           </div>
         </div>
@@ -284,9 +292,14 @@
     </div>
   </section>
 
-  <footer>
+  <footer id="contact">
     <div><p class="eyebrow">Yijie Ren · Seattle, Washington</p><h2>Building AI systems that know what they know—and what they do not.</h2></div>
-    <a href="#top">Back to top ↑</a>
+    <div class="footer-links" aria-label="Contact and profile links">
+      <a href="https://github.com/ren-yijie" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://github.com/ren-yijie/provenance-aware-graph-retrieval" target="_blank" rel="noopener">Selected project ↗</a>
+      <a href="Yijie_Ren_Resume_English.pdf" target="_blank" rel="noopener">Résumé ↗</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
     <p class="copyright">© 2026 Yijie Ren</p>
   </footer>
 </main>
