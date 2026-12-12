@@ -1,6 +1,6 @@
 # ren-yijie.github.io
 
-Personal portfolio of Yijie Ren — research on reliable, cost-efficient AI grounding for small language models and knowledge networks.
+Personal portfolio of Yijie Ren — AI agent development, browser automation, retrieval evaluation, and learning technologies.
 
 The site includes downloadable English and Chinese résumés.
 
